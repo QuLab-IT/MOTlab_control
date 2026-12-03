@@ -59,11 +59,29 @@ python3 arduino_upload.py --sketch_name read_temperatures --port /dev/ttyACM0
 - `--sketch_name`: folder name of the sketch, without `.ino` (the script looks for `<sketch_name>/<sketch_name>.ino`).
 - `--port`: serial port the Arduino is connected to. On the Pi this is usually `/dev/ttyACM0`; run `arduino-cli board list` to check.
 
-## Usage to connect the raspberry and arduino, and read the arduino messages
+## Folders and files organization
+
+scripts:
+    -> Directory with all the raspberry pi scripts to read the arduino information and to plot it;
+    -> Has a gonfig.json to control the settings the python code uses, such as the USB ports mapping, the tapo IP address and account details, and more!
+    
+    . display\_multiple\_temperatures.py       script that reads multiple (4) thermistors from only 1 arduino and displays them in an infinitly growing window;
+    
+    . new\_heating\_cycle.py                   script that reads both the pressure and the thermistors from 1 arduino and 1 pressure controler
+
+src
+    -> Has nothing...
+
+tools
+    -> Has the raspberry pi code that uploads the arduino projects into arduino;
+    -> Has all the arduino projects in their respective directories!
 
 ```sh
 cd ~/CODE/Motlab_control/scripts
 python3 display_multiple_temperatures.py
 ```
 
+Mapping between arduino's pins and the thermisters positions:
+
+(Photo)
 
