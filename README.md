@@ -68,6 +68,7 @@ scripts:
     . display\_multiple\_temperatures.py       script that reads multiple (4) thermistors from only 1 arduino and displays them in an infinitly growing window;
     
     . new\_heating\_cycle.py                   script that reads both the pressure and the thermistors from 1 arduino and 1 pressure controler
+    despite the config.json, it still has ip adresses writen in it! Change TODO
 
 src
     -> Has nothing...
